@@ -1,35 +1,22 @@
-<table>
-<tr>
-<td width="55%" valign="middle">
-<img src="./assets/hero-name.svg" alt="HI, I'M HIJAB AHMAD" width="100%" />
-</td>
-<td width="45%">
-<img src="./assets/hero.png" alt="Professional technology and AI portrait" width="100%" />
-</td>
-</tr>
-</table>
-<br/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3000&pause=800&color=EFA355&center=true&vCenter=true&width=600&height=100&lines=Hi%2C+I'm+Hijab+Ahmad;Curious+about+AI+%2F+ML;Rooted+in+Cybersecurity;Always+building+%26+learning" alt="Typing SVG" />
+</div>
+
+<img src="https://komarev.com/ghpvc/?username=hijabahmad-coder&color=EFA355&style=flat-square&label=Profile+Views" alt="Profile views" />
+
+---
 
 ## About Me
-<table>
-<tr>
-<td width="58%" valign="top">
-I enjoy taking things apart, understanding how they work, and putting that knowledge into practice.
-I explore different areas of technology, from programming and software development to cloud and data, and apply what I learn to real problems.
-I learn by experimenting, building, and figuring things out along the way.
+
+I enjoy taking things apart, understanding how they work, and putting that knowledge into practice. I explore different areas of technology, from programming and software development to cloud and data, and apply what I learn to real problems. I learn by experimenting, building, and figuring things out along the way.
+
+🧩 &nbsp;Understanding how things work
 <br/>
-<img src="./assets/icon-understand.png" width="20" alt="Understanding icon" /> Understanding how things work
+🚀 &nbsp;Exploring technology
 <br/>
-<img src="./assets/icon-explore.png" width="20" alt="Exploring icon" /> Exploring technology
-<br/>
-<img src="./assets/icon-learn.png" width="20" alt="Learning icon" /> Learning by building
-</td>
-<td width="42%" valign="top">
-<img src="./assets/about-me.png" alt="Technology workspace" width="100%" />
-</td>
-</tr>
-</table>
-<br/>
+🛠️ &nbsp;Learning by building
+
+---
 
 ## Technical Stack
 <table>
@@ -69,12 +56,32 @@ I learn by experimenting, building, and figuring things out along the way.
 </td>
 </tr>
 </table>
-<br/>
+
+---
+
+## GitHub Stats
+
+<table>
+<tr>
+<td width="60%">
+<img src="https://github-stats-extended.vercel.app/api?username=hijabahmad-coder&show_icons=true&hide_border=true&title_color=EFA355&icon_color=58A6A6&text_color=c9d1d9&bg_color=0d1117" alt="Hijab's GitHub stats" width="100%" />
+</td>
+<td width="40%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hijabahmad-coder&layout=compact&hide_border=true&title_color=EFA355&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" width="100%" />
+</td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com/?user=hijabahmad-coder&hide_border=true&background=0d1117&ring=EFA355&fire=EFA355&currStreakLabel=58A6A6" alt="GitHub Streak" width="100%" />
+
+---
 
 ## Projects
+
+Currently polishing my first projects before making the repos public — details coming soon.
+
 **Library Book Tracker** — Python OOP app to add/search books and save records to CSV, with a full README. First standalone project.
 
-Repos are private while I'm still polishing them — going public soon. Follow along to catch them when they drop.
 <br/>
 
 ## Currently Exploring
@@ -85,7 +92,8 @@ This profile is a running log of my move from cybersecurity into AI/ML — not a
 **Cloud / AWS** — Picking up cloud fundamentals alongside the ML work.
 
 Repos here will grow as the roadmap moves forward — feel free to follow along and check back.
-<br/>
+
+---
 
 ## Connect
 <p>
