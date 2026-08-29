@@ -72,7 +72,7 @@ I enjoy taking things apart, understanding how they work, and putting that knowl
 </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com/?user=hijabahmad-coder&hide_border=true&background=0d1117&ring=EFA355&fire=EFA355&currStreakLabel=58A6A6" alt="GitHub Streak" width="100%" />
+<img src="https://streak-stats.demolab.com/?user=hijabahmad-coder&hide_border=true&background=0d1117&ring=EFA355&fire=EFA355&currStreakLabel=58A6A6&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" width="100%" />
 
 ---
 
