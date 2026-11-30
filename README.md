@@ -1,27 +1,59 @@
-<!-- HIJAB AHMAD | GitHub Profile -->
+<!--
+  HIJAB AHMAD | GITHUB PROFILE
+  Theme: GitHub Dark + Green
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:071A12,50:0D3B2A,100:071A12&height=190&section=header&text=HIJAB%20AHMAD&fontSize=48&fontColor=E8FFF1&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%26%20TECHNOLOGY&descSize=15&descColor=72D6A0&descAlignY=65" width="100%" />
+<a href="https://github.com/hijabahmad-coder">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=190&section=header&text=HIJAB&fontSize=65&fontColor=39D353&fontAlignY=38&desc=Computer%20Science%20%7C%20Technology%20%7C%20Building&descAlignY=58&descSize=16" width="100%" />
+</a>
 
-<p>
-  <a href="https://www.linkedin.com/in/hijab-ahmad"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D3B2A?style=for-the-badge&logo=linkedin&logoColor=9AF0BE" /></a>
-  <a href="mailto:ahijab721@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D3B2A?style=for-the-badge&logo=gmail&logoColor=9AF0BE" /></a>
-  <a href="https://github.com/hijabahmad-coder"><img src="https://img.shields.io/badge/GitHub-Explore-0D3B2A?style=for-the-badge&logo=github&logoColor=9AF0BE" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Exploring+Technology+%26+Intelligent+Systems;Learning+by+Building;Curious+Mind.+Practical+Work." alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/hijabahmad-coder">
+  <img src="https://komarev.com/ghpvc/?username=hijabahmad-coder&style=flat-square&color=238636&label=PROFILE+VIEWS" />
+</a>
+<a href="https://github.com/hijabahmad-coder?tab=followers">
+  <img src="https://img.shields.io/github/followers/hijabahmad-coder?style=flat-square&color=238636&label=FOLLOWERS" />
+</a>
+<a href="https://github.com/hijabahmad-coder?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-238636?style=flat-square&logo=github" />
+</a>
 
 </div>
 
-## About
+---
 
-I'm a Computer Science undergraduate at **Punjab University College of Information Technology (PUCIT)**, Lahore.
+## `01 / ABOUT ME`
 
-I enjoy understanding how software works, exploring intelligent systems, and turning ideas into practical applications. My approach is to strengthen the fundamentals, learn by building, and be honest about what I've learned and contributed.
+```yaml
+name: Hijab Ahmad
+role: Computer Science Undergraduate
+university: PUCIT, University of the Punjab
+location: Lahore, Pakistan
 
-- 🎓 BS Computer Science — PUCIT, University of the Punjab
-- 📍 Lahore, Pakistan
-- 💡 Interested in software engineering, AI, and problem solving
-- 🔭 Currently strengthening my foundations through coursework and hands-on projects
+interests:
+  - Computer Science
+  - Artificial Intelligence
+  - Software Engineering
+  - Problem Solving
+  - Technology & Innovation
+
+approach:
+  - Understand the fundamentals
+  - Experiment with ideas
+  - Build practical solutions
+  - Learn continuously
+
+status: Always learning, always building.
+```
+
+I enjoy understanding how technology works beneath the surface and turning that understanding into practical applications.
+
+I'm interested in exploring different areas of computer science, connecting concepts, and building projects that solve real problems.
 
 ---
 
